@@ -1,0 +1,14 @@
+/Users/redouanemaamri/Desktop/MyFirstDotnetApp/atelier 3/obj/Debug/net9.0/atelier 3.GeneratedMSBuildEditorConfig.editorconfig
+/Users/redouanemaamri/Desktop/MyFirstDotnetApp/atelier 3/obj/Debug/net9.0/atelier 3.AssemblyInfoInputs.cache
+/Users/redouanemaamri/Desktop/MyFirstDotnetApp/atelier 3/obj/Debug/net9.0/atelier 3.AssemblyInfo.cs
+/Users/redouanemaamri/Desktop/MyFirstDotnetApp/atelier 3/obj/Debug/net9.0/atelier 3.csproj.CoreCompileInputs.cache
+/Users/redouanemaamri/Desktop/MyFirstDotnetApp/atelier 3/bin/Debug/net9.0/atelier 3
+/Users/redouanemaamri/Desktop/MyFirstDotnetApp/atelier 3/bin/Debug/net9.0/atelier 3.deps.json
+/Users/redouanemaamri/Desktop/MyFirstDotnetApp/atelier 3/bin/Debug/net9.0/atelier 3.runtimeconfig.json
+/Users/redouanemaamri/Desktop/MyFirstDotnetApp/atelier 3/bin/Debug/net9.0/atelier 3.dll
+/Users/redouanemaamri/Desktop/MyFirstDotnetApp/atelier 3/bin/Debug/net9.0/atelier 3.pdb
+/Users/redouanemaamri/Desktop/MyFirstDotnetApp/atelier 3/obj/Debug/net9.0/atelier 3.dll
+/Users/redouanemaamri/Desktop/MyFirstDotnetApp/atelier 3/obj/Debug/net9.0/refint/atelier 3.dll
+/Users/redouanemaamri/Desktop/MyFirstDotnetApp/atelier 3/obj/Debug/net9.0/atelier 3.pdb
+/Users/redouanemaamri/Desktop/MyFirstDotnetApp/atelier 3/obj/Debug/net9.0/atelier 3.genruntimeconfig.cache
+/Users/redouanemaamri/Desktop/MyFirstDotnetApp/atelier 3/obj/Debug/net9.0/ref/atelier 3.dll
